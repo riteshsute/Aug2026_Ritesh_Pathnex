@@ -1,0 +1,22 @@
+28-Nov-2026
+
+Completed Tasks
+
+# written the Lab code and pushed -  20 min
+# Revised the Question sets - 3 hours
+# Evening Session - 2:30 hour 
+# Studied about the AI related stuff - 1 hour
+# watched the k8s and new relic troubleshooting = 2:30 hour 
+
+Tommorrow's Tasks
+
+# Study the Ai (Pick one workflow and understand it well )  
+# Do the Question Sets revision atleast 3
+# Practice the Python and bash scripting 
+# Record Introduction Video
+# write the Lab code and push it to github by understanding it 
+
+
+
+
+ 
